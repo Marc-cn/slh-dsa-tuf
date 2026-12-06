@@ -1,0 +1,5 @@
+{"_type":"root","consistent_snapshot":true,"expires":"2030-01-01T00:00:00Z","keys":{"fdd7a4afe158526f6f2d6d63dc3bc0785adc56b20f8df748fdd78ec4ef57016f":{"keytype":"slh-dsa","keyval":{"public":"-----BEGIN PUBLIC KEY-----
+MEAwCwYJYIZIAWUDBAMWAzEAMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHtvKCzhFv
+9ZvOLZ/EpnxgMdq9zjJsNPVB
+-----END PUBLIC KEY-----
+"},"scheme":"slh-dsa-sha2-192s/1"}},"roles":{"root":{"keyids":["fdd7a4afe158526f6f2d6d63dc3bc0785adc56b20f8df748fdd78ec4ef57016f"],"threshold":1},"snapshot":{"keyids":["fdd7a4afe158526f6f2d6d63dc3bc0785adc56b20f8df748fdd78ec4ef57016f"],"threshold":1},"targets":{"keyids":["fdd7a4afe158526f6f2d6d63dc3bc0785adc56b20f8df748fdd78ec4ef57016f"],"threshold":1},"timestamp":{"keyids":["fdd7a4afe158526f6f2d6d63dc3bc0785adc56b20f8df748fdd78ec4ef57016f"],"threshold":1}},"spec_version":"1.0.0","version":1}

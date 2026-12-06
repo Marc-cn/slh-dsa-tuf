@@ -1,0 +1,5 @@
+{"_type":"root","consistent_snapshot":true,"expires":"2030-01-01T00:00:00Z","keys":{"cbd7ad3051ae9bd0c0b3bb8388f58896e40bfe22ba9e35c856bb80c4de646405":{"keytype":"slh-dsa","keyval":{"public":"-----BEGIN PUBLIC KEY-----
+MDAwCwYJYIZIAWUDBAMUAyEAICEiIyQlJicoKSorLC0uL5kM5imHkrEohGqOSjpo
+lUw=
+-----END PUBLIC KEY-----
+"},"scheme":"slh-dsa-sha2-128s/1"}},"roles":{"root":{"keyids":["cbd7ad3051ae9bd0c0b3bb8388f58896e40bfe22ba9e35c856bb80c4de646405"],"threshold":1},"snapshot":{"keyids":["cbd7ad3051ae9bd0c0b3bb8388f58896e40bfe22ba9e35c856bb80c4de646405"],"threshold":1},"targets":{"keyids":["cbd7ad3051ae9bd0c0b3bb8388f58896e40bfe22ba9e35c856bb80c4de646405"],"threshold":1},"timestamp":{"keyids":["cbd7ad3051ae9bd0c0b3bb8388f58896e40bfe22ba9e35c856bb80c4de646405"],"threshold":1}},"spec_version":"1.0.0","version":1}

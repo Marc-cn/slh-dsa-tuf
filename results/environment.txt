@@ -1,0 +1,16 @@
+Operating system: Red Hat Enterprise Linux 10.3
+Architecture: x86_64
+Virtualization: VMware
+Virtual CPUs: 8
+CPU: Intel Xeon Gold 6330 @ 2.00 GHz
+Python: 3.12.16
+PyCryptodome: 4.7.0
+securesystemslib: 1.5.1
+OpenSSL: 3.5.9
+Operating system FIPS mode: disabled
+Signing threads: 1
+Signing iterations per parameter set: 100
+Verification iterations per parameter set: 1000
+Signing mode: hedged
+Verification signatures: deterministic
+Timing function: time.perf_counter_ns()

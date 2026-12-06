@@ -1,0 +1,7 @@
+{
+  "keytype": "slh-dsa",
+  "scheme": "slh-dsa-sha2-128s/1",
+  "keyval": {
+    "public": "-----BEGIN PUBLIC KEY-----\nMDAwCwYJYIZIAWUDBAMUAyEAICEiIyQlJicoKSorLC0uL5kM5imHkrEohGqOSjpo\nlUw=\n-----END PUBLIC KEY-----\n"
+  }
+}
