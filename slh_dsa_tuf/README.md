@@ -10,7 +10,7 @@ Run from the top of the repository. It needs PyCryptodome 4.7.0 or later and sec
 
 ```sh
 python -m pip install ".[test]"
-python -m pytest tests
+python -m pytest slh_dsa_tuf/tests
 ```
 
 ```python

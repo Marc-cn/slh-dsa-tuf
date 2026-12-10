@@ -18,7 +18,7 @@ from slh_dsa_tuf import SLHDSAKey, SLHDSASigner
 
 slh_dsa_tuf.register()
 
-VECTORS = Path(__file__).parent.parent / "test-vectors"
+VECTORS = Path(__file__).parent.parent.parent / "test-vectors"
 SCHEMES = [
     slh_dsa_tuf.SLHDSA_SHA2_128S_1,
     slh_dsa_tuf.SLHDSA_SHA2_192S_1,
