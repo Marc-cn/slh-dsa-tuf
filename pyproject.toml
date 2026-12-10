@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slh-dsa-tuf"
+version = "0.1.0"
+description = "Experimental SLH-DSA (FIPS 205) key and signer for securesystemslib"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.9"
+dependencies = [
+    "pycryptodome>=4.7.0",
+    "securesystemslib>=1.5.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "tuf"]
+
+[tool.setuptools]
+packages = ["slh_dsa_tuf"]
